@@ -16,7 +16,7 @@
   // ── Knowledge base. Keep answers short, factual and current. ──
   var KB = [
     { k:["price","cost","how much","fee","charge","pricing","naira","afford","expensive"],
-      a:"ConfHub is priced per conference:<br><b>Basic</b> ₦399,000 — the event app.<br><b>Standard</b> ₦599,000 — adds QR check-in, abstracts listing, sponsors, feedback and certificates.<br><b>Premium</b> — custom, for large congresses with abstract review and online payment.<br><br>Most associations have a sponsor cover it. <a href=\"pricing.html\">See pricing</a>." },
+      a:"ConfHub is priced per conference:<br><b>Essentials</b> ₦750,000 — the event app, announcements, feedback and certificates.<br><b>Conference</b> ₦1,500,000 — adds QR passes and check-in, abstracts listing, sponsors, live stream and LOC dashboards.<br><b>Congress</b> from ₦3,500,000 — adds abstract submission and review, online registration and payment, CPD tracking and on-site support.<br><br>Most associations have a sponsor cover it. <a href=\"pricing.html\">See pricing</a>." },
     { k:["sponsor","who pays","pay for it","budget","funding"],
       a:"In most cases a sponsor pays. An exhibitor or industry partner funds the platform in exchange for placement in the app, so it doesn't come out of association funds. We'll draft that proposal for you." },
     { k:["confhub do","what can confhub","features","platform","services","what is confhub","about confhub"],
